@@ -8,13 +8,13 @@ I'm Stavros, an independent researcher in computational neuroscience and machine
 
 - **Interests:** Connectome-derived graph architectures, world model systems, biological inductive biases in machine learning, multi-agent systems, and applied AI in healthcare and decision support.
 
-- **Current research:** Connectome-derived graph architectures for predictive systems. Investigating whether sparse, community-structured topologies derived from the Drosophila connectome (and more to come), used as architectural priors in machine learning systems, confer measurable advantages over homogeneous architectures in the regime of distribution shift in environment dynamics. Manuscript in preparation; arXiv preprint forthcoming.
+- **Current research:** What the exact wiring of a complete brain adds beyond its connection statistics, studied in the larval *Drosophila* connectome. Preprint: [arXiv:2606.17745](https://arxiv.org/abs/2606.17745). Verification bundle: [github.com/Stavros963/fcta](https://github.com/Stavros963/fcta).
 
 - **Collaboration:** I value direct, peer-level exchange. Open to discussions with researchers in computational neuroscience, world models, graph neural networks, or applied AI in clinical and operational settings.
 
 ## What You'll Find Here
 
-Public repositories will be released alongside the arXiv preprint. Until then, this page serves as a contact and reference point.
+The verification bundle for the preprint is in [`fcta`](https://github.com/Stavros963/fcta).
 
 - ORCID: [0009-0007-1500-9779](https://orcid.org/0009-0007-1500-9779)
 - Location: Lausanne, Switzerland
@@ -23,7 +23,7 @@ Public repositories will be released alongside the arXiv preprint. Until then, t
 ---
 
 **Let's Connect:**
-- [LinkedIn]www.linkedin.com/in/interimexecutivetherianos/
+- [LinkedIn](https://www.linkedin.com/in/stavrostherianos/)
 - [Email]stavros(at)ik.me
 
 Looking forward to engaging with you!
